@@ -1,0 +1,23 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.gav-uc/record",
+  "title": "CAST Record",
+  "description": "CAST Record makes your AI an expert on venue and event technology, with every fact sourced.",
+  "version": "1.0.4",
+  "websiteUrl": "https://record.the-cast.org",
+  "icons": [
+    {
+      "src": "https://record.the-cast.org/cast-icon-512.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://record.the-cast.org/api/mcp/open"
+    }
+  ]
+}
